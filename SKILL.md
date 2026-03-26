@@ -70,7 +70,8 @@ Collect enough results per platform for meaningful comparison before filtering.
 
 Score each result 0-10 using signals collected. Apply weights from platform file if it exists, otherwise use defaults below.
 
-Return results with:
+Each result MUST include:
+- **Link** to the original content (full URL, clickable)
 - Score and brief reasoning
 - Which signals stood out
 - Any red flags
