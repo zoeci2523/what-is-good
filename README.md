@@ -26,18 +26,6 @@ This skill evaluates content quality by collecting engagement signals from platf
 - Ships with scoring rules for YouTube, Reddit, GitHub, and Google; add your own with `/what-is-good-customize`
 - Default search: GitHub only (to keep token usage low). Add more platforms as you like
 
-## Install
-
-```bash
-# Clone the repo and copy only the skill files
-git clone https://github.com/user/what-is-good.git /tmp/what-is-good
-mkdir -p ~/.claude/skills/what-is-good
-cp /tmp/what-is-good/SKILL.md ~/.claude/skills/what-is-good/
-cp -r /tmp/what-is-good/references ~/.claude/skills/what-is-good/
-rm -rf /tmp/what-is-good
-```
-
-
 ## Usage
 
 ```

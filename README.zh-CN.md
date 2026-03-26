@@ -26,18 +26,6 @@
 - 内置 YouTube、Reddit、GitHub、Google 的评分规则；可通过 `/what-is-good-customize` 添加更多
 - 默认只搜 GitHub（节省 token），可自行添加更多平台
 
-## 安装
-
-```bash
-# 克隆仓库，只复制 skill 文件
-git clone https://github.com/user/what-is-good.git /tmp/what-is-good
-mkdir -p ~/.claude/skills/what-is-good
-cp /tmp/what-is-good/SKILL.md ~/.claude/skills/what-is-good/
-cp -r /tmp/what-is-good/references ~/.claude/skills/what-is-good/
-rm -rf /tmp/what-is-good
-```
-
-
 ## 使用
 
 ```
