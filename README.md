@@ -26,6 +26,10 @@ This skill evaluates content quality by collecting engagement signals from platf
 - Ships with scoring rules for YouTube, Reddit, GitHub, and Google; add your own with `/what-is-good-customize`
 - Default search: GitHub only (to keep token usage low). Add more platforms as you like
 
+## Install
+
+Copy `SKILL.md` and the `references/` folder into your agent's skill directory. That's the entire skill — nothing else needed.
+
 ## Usage
 
 ```
@@ -88,7 +92,6 @@ what-is-good/
 │       ├── reddit.md               # Reddit scoring rules
 │       ├── github.md               # GitHub scoring rules
 │       └── google.md               # Google scoring rules
-└── what-is-good.skill              # Packaged skill for easy install
 ```
 
 ## License

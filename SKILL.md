@@ -22,7 +22,27 @@ Do not silently degrade. Always tell the user which tier is active.
 
 ### Step 1 — Parse the request
 
-**No topic provided?** Show current config and ask what to customize (see Customize section below).
+**No topic provided?** Show the welcome message below, then stop and wait for user input.
+
+```
+👋 What Is Good — find quality content by reading community signals
+
+Usage:
+  /what-is-good [topic]              Search for quality content on a topic
+  /what-is-good-customize            Configure platforms and preferences
+
+Examples:
+  /what-is-good React Server Components best practices
+  /what-is-good best AI agent frameworks 2025
+  /what-is-good system design interview resources
+
+Current setup:
+  Active platforms: [read from default-platforms.md]
+  Browser CLI: [detect opencli / bb-browser / neither]
+  User preferences: [configured / not configured]
+
+💡 Tip: Run /what-is-good-customize to add platforms, set language preferences, or create custom scoring rules.
+```
 
 Otherwise identify:
 - **Topic**: what the user is looking for and why

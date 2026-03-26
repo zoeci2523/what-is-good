@@ -26,6 +26,10 @@
 - 内置 YouTube、Reddit、GitHub、Google 的评分规则；可通过 `/what-is-good-customize` 添加更多
 - 默认只搜 GitHub（节省 token），可自行添加更多平台
 
+## 安装
+
+把 `SKILL.md` 和 `references/` 文件夹复制到你的 agent 的 skill 目录下即可。这就是整个 skill，不需要其他东西。
+
 ## 使用
 
 ```
@@ -88,7 +92,6 @@ what-is-good/
 │       ├── reddit.md               # Reddit 评分规则
 │       ├── github.md               # GitHub 评分规则
 │       └── google.md               # Google 评分规则
-└── what-is-good.skill              # 打包好的 skill 文件
 ```
 
 ## 许可证
